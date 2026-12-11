@@ -1,5 +1,6 @@
 import { readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 import { loadPackFromFile } from '../src/loader.js';
